@@ -30,6 +30,7 @@ public:
 	
 protected:
 	virtual void BeginPlay() override;
+	virtual void OnHandleDeath() override;
 
 private:
 	UPROPERTY(VisibleAnywhere, Category = "Crash|Abilities")
